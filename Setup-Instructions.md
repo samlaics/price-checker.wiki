@@ -16,5 +16,4 @@ $password = 'pass';
 ?>`  
 
 4. put the files in this repo somewhere in /var/www/html  
-
-![](https://photos.google.com/share/AF1QipNNME_FEyr5rHPeW-oNHHB6hAm63NGu7P0IzyVzGkmOZmDxewyRce_aJzNtuGiYbw/photo/AF1QipMNt7dudsCM6YjOHgEIggKRpf6neJMkEH68aQDP?key=elhzeFRNNV9ZVk1NLXJtTl9BYnZ4dWlsb0c0aWtn)
+![](http://imgur.com/AVqg4rQ)
